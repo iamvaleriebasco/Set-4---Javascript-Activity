@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set 4 - Group 4</title>
+</head>
+<body>
+    
+</body>
+<script>
+let sports = ["Soccer", "Basketball", "Tennis", "Baseball", "Swimming"];
+
+console.log("First sport:", sports[0]);
+console.log("Last sport:", sports[sports.length - 1]);
+
+
+let middleSports = sports.slice(3, 6);
+console.log("Middle sports:", middleSports);
+
+
+console.log("Total number of sports:", sports.length);
+
+
+let sports2D = [
+  sports.slice(0, 5), 
+  sports.slice(5, 10) 
+];
+
+console.log("Sports Array:");
+for (let row = 0; row < sports2D.length; row++) {
+  for (let col = 0; col < sports2D[row].length; col++) {
+    console.log(`Row ${row}, Col ${col}:`, sports2D[row][col]);
+    
+  }
+    let numbers = [10, 20, 30, 40, 50];
+    numbers[0] = 100;
+    numbers[4] = 500;
+
+
+    for (let i = 0; i < numbers.length; i++) {
+  numbers[i] = numbers[i] / 2;
+}
+
+console.log("Modified numbers:", numbers);
+}
+    let vehicles = ["Car", "Motorcycle", "Bicycle"];
+    let vehicles1 = ["Boat", "Plane"];
+
+    vehicles[2] = "Truck";
+    console.log(vehicles);
+
+
+    vehicles.splice(0,1);
+    console.log(vehicles);
+
+    vehicles.slice(0,1,2);
+
+    let mergedVehicles = vehicles.concat(vehicles1);
+    console.log(mergedVehicles);
+
+   
+
+    if (mergedVehicles.includes("Truck")) {
+        console.log("Truck exists" );
+        } else {
+        console.log("Truck does not exist");
+        }
+
+</script>
+</html>
